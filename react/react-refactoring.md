@@ -84,6 +84,3 @@ Explain how the refactoring improves:
 - Keep solutions practical and production-friendly
 
 ---
-
-## Input
-<PASTE YOUR CODE HERE>
