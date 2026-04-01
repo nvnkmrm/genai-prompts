@@ -40,9 +40,6 @@ Your task is to generate unit tests using Jest (and React Testing Library if nee
 - Include necessary imports
 - No explanations unless absolutely required
 
-## Input
-<PASTE YOUR REACT TYPESCRIPT FILE HERE>
-
 ## Expected Outcome
 - Minimal number of test cases
 - Full coverage (100% lines + branches)
